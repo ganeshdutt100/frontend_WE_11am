@@ -1,2 +1,3 @@
-> console.log("I am arrow function ");
-//
+function () {
+    return this.name;
+  },
