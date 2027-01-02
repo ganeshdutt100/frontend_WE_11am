@@ -56,7 +56,7 @@
 // console.log(b());
 // // console.log(a);
 
-let a = 56;
-let output = a.toString();
-
-console.log(typeof output);
+// let a = 56;
+// let output = a.toString();
+//
+// console.log(typeof output);
